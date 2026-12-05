@@ -26,7 +26,7 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,tailwind,flask,mysql,sklearn,opencv,git,github&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,tailwind,flask,mysql,git,github&theme=dark" alt="Tech Stack" />
   <br /><br />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
