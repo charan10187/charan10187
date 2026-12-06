@@ -2,7 +2,7 @@
 
 # Hi there, I'm Sri Charan Surepalli 👋
 
-### Incubation Intern at Zoho Corporation | Python & AI Enthusiast | Full-Stack Developer
+### Intern at Zoho Corporation | Python & AI Enthusiast | Full-Stack Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sri_Charan_Surepalli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sri-charan-surepalli/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-surepalli__sri__charan-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/surepalli_sri_charan/)
