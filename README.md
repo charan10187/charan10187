@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-- 💼 Currently working as an **Intern at Zoho Corporation**
+- 💼 Currently working as an **Intern**
 - 🤖 Passionate about **Python, Artificial Intelligence, and Full-Stack Web Development**
 - 🛠️ I enjoy building real-world applications — from ML-powered healthcare tools and computer vision systems to responsive web interfaces
 - 🧩 Consistently sharpening my problem-solving and DSA skills on **LeetCode**
