@@ -29,7 +29,6 @@
   <img src="https://skillicons.dev/icons?i=py,java,js,html,css,tailwind,flask,mysql,git,github&theme=dark" alt="Tech Stack" />
   <br /><br />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
 </div>
 
