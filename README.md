@@ -16,7 +16,7 @@
 ### 👨‍💻 About Me
 
 - 💼 Currently working as an **Intern**
-- 🤖 Passionate about **Python, Agentic AI, and Full-Stack Web Development**
+- 🤖 Passionate about **Python,Java, Agentic AI, and Full-Stack Web Development**
 - 🛠️ I enjoy building real-world applications — from ML-powered healthcare tools and computer vision systems to responsive web interfaces
 - 🧩 Consistently sharpening my problem-solving and DSA skills on **LeetCode**
 - 📫 Open to collaborating on **AI/ML, Python, and Full-Stack projects** — feel free to reach out!
